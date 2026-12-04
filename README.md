@@ -1,102 +1,40 @@
-<!-- Header Section -->
-<h1 align="center">👋 Hi, I'm <span style="color:#4e9eff;">Emmanuel P. Kwoba</span></h1>
-<h3 align="center">💻 Software Developer | AI Agent Developer | C#/.NET | Django | IT Support</h3>
+# Emmanuel P. Kwoba
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PetitKwoba&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-</p>
+**Software Developer · Full-Stack Products · Applied Machine Learning**
 
----
+I build practical software for real workflows—from privacy-conscious community tools and financial reporting systems to data-rich applications. My work spans product interfaces, backend APIs, workflow design, and the engineering choices that make systems clear and dependable.
 
-### 🧑‍💻 About Me
+## Selected work
 
-- 🎓 **B.Sc. Software Development Student** at *KCA University*  
-- 🚀 Building web applications with **Django, React, C#/.NET & PostgreSQL**
-- 🤖 Exploring **AI agent development**, including tool-integrated and workflow-driven applications
-- 💡 I love turning ideas into **functional, user-centered digital experiences**  
-- 🌍 Open to collaborations in **open-source**, **AI-driven tools**, and **social-impact tech**  
+### [Amani Circle](https://github.com/PetitKwoba/Amani-Circle)
+An offline-first PeaceTech application for anonymous community reporting, responder workflows, and privacy-safe public trend summaries.
 
----
+**Built with:** TypeScript, React, FastAPI, SQLite
 
-### 🛠️ Tech Stack
+### [Calibration Classifiers Platform](https://github.com/PetitKwoba/calibration-classifiers-platform)
+An educational machine-learning laboratory for evaluating classifiers and calibrating predicted probabilities, with reliability visualizations and metrics such as ECE, Brier score, and log loss.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,django,csharp,dotnet,postgresql,git,github,vscode,postman&theme=light" />
-</p>
+**Built with:** Common Lisp, React, TypeScript
 
----
+### [Windbrook Client Report Portal](https://github.com/PetitKwoba/windbrook)
+A financial reporting portal that automates cash-flow and net-worth calculations and generates PDF reports with saved report history.
 
-### 🚀 Featured Projects  
+**Built with:** Python, SQLite, ReportLab
 
-#### 🛒 [StawiFoods](https://github.com/PetitKwoba/stawifoods)  
-A **React-based information site** for showcasing food products.
+### [Trip Viser](https://github.com/PetitKwoba/trip_viser) · [Live demo](https://trip-viser.vercel.app)
+A full-stack trip-routing and ELD log application with map-based route visualization and supervisor review workflows.
 
-**Highlights:**  
-- 📱 Mobile-first responsive design  
-- 🔍 Built-in SEO optimization  
-- 🧭 Clean UI with reusable components  
+**Built with:** Django REST Framework, React, Leaflet, PostgreSQL
 
-**Stack:** React • JavaScript • CSS  
+## Technical focus
+
+- **Languages:** TypeScript, Python, JavaScript, Common Lisp
+- **Web:** React, Django REST Framework, FastAPI
+- **Data:** PostgreSQL, SQLite
+- **Areas:** API design, workflow systems, applied ML, data visualization, privacy-aware product development
+
+I’m especially interested in building software that makes complex data and processes easier to understand and use.
 
 ---
 
-#### 📲 [IntaSend STK Push Integration](https://github.com/PetitKwoba/intasend-stkpush)  
-A **Django integration** with the **IntaSend M-Pesa API** to simplify mobile payments.
-
-**Highlights:**  
-- 💰 Automated M-Pesa payments  
-- ⚙️ Simplified checkout flow for fintech apps  
-- 🧩 Reusable Django app component  
-
-**Stack:** Python • Django • M-Pesa API  
-
----
-
-#### 🌍 [Trip Viser](https://github.com/PetitKwoba/trip_viser)  
-A **travel recommendation platform** using **React + Django REST Framework**.
-
-**Highlights:**  
-- 🧭 Personalized trip suggestions  
-- 🌐 API-driven content delivery  
-- 💻 Clean, responsive UI  
-
-**Stack:** React • Django • PostgreSQL  
-
----
-
-### 🧭 Developer Snapshot
-
-| Area | Focus |
-|------|--------|
-| 💻 Languages | Python, JavaScript, C# |
-| 🧰 Frameworks | Django, Django REST Framework, React, .NET |
-| 🤖 AI Development | AI agents, tool integration, agent workflows |
-| 🗄️ Databases | PostgreSQL, SQLite |
-| ☁️ Deployment | Netlify, Render, Docker |
-| 🧠 Interests | Backend Optimization, API Design, Cloud Dev |
-| 🧩 Soft Skills | Problem-Solving, Collaboration, Adaptability |
-
----
-
-### 💾 Coding Activity & Contributions
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PetitKwoba&show_icons=true&theme=tokyonight&hide_rank=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PetitKwoba&theme=tokyonight" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PetitKwoba&theme=react-dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PetitKwoba&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
-> 💡 *I consistently commit code across personal, academic, and open-source projects — focusing on clean structure, modularity, and continuous improvement.*
-
----
-
-### 📚 Currently Learning
-- Building AI agents and exploring practical agent workflows
-- Deepening my C# and .NET development skills
+[GitHub repositories](https://github.com/PetitKwoba?tab=repositories)
