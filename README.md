@@ -4,9 +4,9 @@
 
 ### Full-Stack Engineer · Applied ML · Data Products
 
-I design and build dependable software for complex workflows—from privacy-conscious
-community platforms and financial reporting tools to data-rich applications and
-machine-learning laboratories.
+I turn complex workflows into clear, dependable products. My work sits at the
+intersection of product engineering, backend systems, and applied data—where
+good UX and trustworthy software matter equally.
 
 <a href="https://github.com/PetitKwoba?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"></a>
 <a href="https://x.com/ptech_kenya"><img src="https://img.shields.io/badge/Connect%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Connect on X"></a>
@@ -19,12 +19,34 @@ machine-learning laboratories.
   <img src="https://skillicons.dev/icons?i=ts,react,python,fastapi,django,postgres,sqlite,docker,git&perline=9" alt="Technologies: TypeScript, React, Python, FastAPI, Django, PostgreSQL, SQLite, Docker, Git">
 </div>
 
+<br>
+
+<div align="center">
+  <a href="#featured-projects">Featured work</a> ·
+  <a href="#technical-focus">Technical focus</a> ·
+  <a href="#github-at-a-glance">GitHub activity</a>
+</div>
+
 ## What I build
 
 - **Product-focused web applications** with accessible interfaces, clear workflows, and responsive UX.
 - **Reliable backend systems** with versioned APIs, authentication, role-based access, and durable data models.
 - **Data and ML experiences** that turn metrics, uncertainty, and operational data into useful decisions.
 - **Privacy-aware tools** designed for low-bandwidth environments, consent, and safe public reporting.
+
+## How I work
+
+```mermaid
+flowchart LR
+    A[Understand the workflow] --> B[Model the domain]
+    B --> C[Build the smallest useful system]
+    C --> D[Measure reliability and usability]
+    D --> C
+```
+
+I care about the details that make software hold up in practice: explicit
+domain models, useful feedback states, accessible interfaces, observable
+workflows, and tests around the logic that matters.
 
 ## Featured projects
 
@@ -34,7 +56,10 @@ machine-learning laboratories.
 
 ### [Amani Circle](https://github.com/PetitKwoba/Amani-Circle)
 
-An offline-first, multilingual PeaceTech platform for anonymous community reporting, responder workflows, and privacy-safe public trend summaries.
+**Community safety · Offline-first**
+
+Anonymous reporting, responder workflows, and privacy-safe public trend
+summaries in a multilingual, low-bandwidth PeaceTech platform.
 
 `React` `TypeScript` `FastAPI` `SQLite` `PWA`
 
@@ -43,7 +68,10 @@ An offline-first, multilingual PeaceTech platform for anonymous community report
 
 ### [Calibration Classifiers](https://github.com/PetitKwoba/calibration-classifiers-platform)
 
-An educational ML laboratory for comparing classifiers, calibration methods, and probability reliability through an accessible web dashboard.
+**Applied ML · Data visualization**
+
+An educational laboratory for comparing classifiers, calibration methods, and
+probability reliability through an accessible web dashboard.
 
 `Common Lisp` `React` `TypeScript` `Docker`
 
@@ -54,7 +82,10 @@ An educational ML laboratory for comparing classifiers, calibration methods, and
 
 ### [Windbrook Client Report Portal](https://github.com/PetitKwoba/windbrook)
 
-An internal financial reporting system that automates cash-flow and net-worth calculations, then produces immutable PDF and Excel reports.
+**Workflow automation · Financial reporting**
+
+Automates cash-flow and net-worth calculations, then produces immutable PDF and
+Excel reports for a client reporting workflow.
 
 `Python` `SQLite` `ReportLab` `Railway`
 
@@ -63,7 +94,10 @@ An internal financial reporting system that automates cash-flow and net-worth ca
 
 ### [Trip Viser](https://github.com/PetitKwoba/trip_viser) · [Live demo](https://trip-viser.vercel.app)
 
-Full-stack trip routing and ELD log software with map visualizations, driver workflows, supervisor approvals, and printable daily sheets.
+**Operations · Maps and visualization**
+
+Trip routing and ELD log software with map visualization, driver workflows,
+supervisor approvals, and printable daily sheets.
 
 `Django` `DRF` `React` `Leaflet` `PostgreSQL`
 
@@ -74,7 +108,10 @@ Full-stack trip routing and ELD log software with map visualizations, driver wor
 
 ### [Data Fundamentals](https://github.com/PetitKwoba/data-fundamentals-final-project)
 
-A Supabase/PostgreSQL task-management system demonstrating row-level security, role-based access control, and least-privilege data access.
+**Data security · PostgreSQL**
+
+A task-management system demonstrating row-level security, role-based access
+control, and least-privilege data access.
 
 `PostgreSQL` `Supabase` `RLS` `RBAC`
 
@@ -83,7 +120,10 @@ A Supabase/PostgreSQL task-management system demonstrating row-level security, r
 
 ### [Coding Agent Workshop](https://github.com/PetitKwoba/how-to-build-a-coding-agent)
 
-A hands-on progression from conversational AI to tool-using agents with file access, shell execution, editing, and code search.
+**Agent systems · Developer tooling**
+
+A progression from conversational AI to tool-using agents with file access,
+shell execution, editing, and code search.
 
 `Go` `Claude API` `Tool use` `Agent systems`
 
@@ -103,6 +143,11 @@ A hands-on progression from conversational AI to tool-using agents with file acc
 <td><strong>Engineering</strong><br>API design · Accessibility · Testing · Docker · CI/CD · Privacy</td>
 </tr>
 </table>
+
+### Current interests
+
+Agentic developer tools · trustworthy ML evaluation · accessible data products ·
+privacy-aware systems
 
 ## GitHub at a glance
 
