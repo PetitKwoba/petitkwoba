@@ -9,6 +9,7 @@ intersection of product engineering, backend systems, and applied data—where
 good UX and trustworthy software matter equally.
 
 <a href="https://github.com/PetitKwoba?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"></a>
+<a href="https://www.linkedin.com/in/emmanuel-petit-kwoba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 <a href="https://x.com/ptech_kenya"><img src="https://img.shields.io/badge/Connect%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Connect on X"></a>
 
 </div>
@@ -16,7 +17,7 @@ good UX and trustworthy software matter equally.
 <br>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,python,fastapi,django,postgres,sqlite,docker,git&perline=9" alt="Technologies: TypeScript, React, Python, FastAPI, Django, PostgreSQL, SQLite, Docker, Git">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,fastapi,django,cloudflare,postgres,sqlite,docker,git&perline=11" alt="Technologies: TypeScript, React, Next.js, Python, FastAPI, Django, Cloudflare, PostgreSQL, SQLite, Docker, Git">
 </div>
 
 <br>
@@ -136,11 +137,11 @@ shell execution, editing, and code search.
 <table>
 <tr>
 <td><strong>Languages</strong><br>TypeScript · Python · JavaScript · Common Lisp · Go · SQL</td>
-<td><strong>Application</strong><br>React · FastAPI · Django REST Framework · Tailwind CSS</td>
+<td><strong>Application</strong><br>React · Next.js · FastAPI · Django REST Framework · Tailwind CSS</td>
 </tr>
 <tr>
 <td><strong>Data</strong><br>PostgreSQL · SQLite · Supabase · Data visualization · ML evaluation</td>
-<td><strong>Engineering</strong><br>API design · Accessibility · Testing · Docker · CI/CD · Privacy</td>
+<td><strong>Engineering</strong><br>API design · Cloudflare · Accessibility · Testing · Docker · CI/CD · Privacy</td>
 </tr>
 </table>
 
